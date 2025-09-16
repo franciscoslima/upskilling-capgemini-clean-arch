@@ -11,6 +11,9 @@ public class CriarTarefaUseCase {
     }
 
     public void executar(String descricao) {
+        if (descricao == null || descricao.trim().isEmpty()) {
+            throw new RuntimeException("Descrição inválida. A tarefa não foi cadastrada.");
+        }
         Tarefa tarefa = new Tarefa(descricao);
         tarefaRepository.cadastrarTarefa(tarefa.getId(), tarefa.getDescricao(), tarefa.getStatus());
         System.out.println("Tarefa cadastrada: " + tarefa);

@@ -13,6 +13,10 @@ public class AlunoRepositoryInMemory implements AlunoRepository {
     public AlunoRepositoryInMemory() {
     }
 
+    public List<Aluno> getAlunosCadastrados() {
+        return alunosCadastrados;
+    }
+
     @Override
     public void salvar(Aluno aluno) {
         alunosCadastrados.add(aluno);

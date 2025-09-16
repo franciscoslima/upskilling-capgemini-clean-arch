@@ -1,7 +1,5 @@
 package com.upskilling.core.useCase;
 
-
-import com.upskilling.core.model.Funcionario;
 import com.upskilling.core.repository.FuncionarioRepository;
 
 public class CadastrarFuncionarioUseCase {
